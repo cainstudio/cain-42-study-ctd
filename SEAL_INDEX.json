@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "ctd-confirm-to-decide-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/ctd-confirm-to-decide-2026-11-30/",
+   "decision_id": "fd_a705f976d9f64dd7ba18c8dc",
+   "ip_flagged": 0,
+   "merkle_root": "724fba03cd478182885297a3f904ee98ceeb0719d3980c2d7dc5075a4765dd29",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000001035",
+   "seal_number": 1035,
+   "sealed_at": "2026-11-30T17:06:28Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}
